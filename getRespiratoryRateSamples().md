@@ -10,7 +10,7 @@ let options = {
 };
 ```
 
-the callback function will be called with a `samples` array containing objects with *value*, *startDate*, and *endDate* fields
+The callback function will be called with a `samples` array containing objects with *value*, *startDate*, and *endDate* fields
 
 ```javascript
 AppleHealthkit.getRespiratoryRateSamples(options, (err: Object, results: Array<Object>) => {
