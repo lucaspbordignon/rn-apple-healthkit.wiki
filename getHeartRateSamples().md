@@ -1,4 +1,4 @@
-query for heart rate samples. the options object is used to setup a query to retrieve relevant samples.
+Query for heart rate samples. the options object is used to setup a query to retrieve relevant samples.
 ```javascript
 let options = {
   unit: 'bpm', // optional; default 'bpm'
@@ -8,3 +8,19 @@ let options = {
   limit:10, // optional; default no limit
 };
 ```
+
+The callback function will be called with a `samples` array containing objects with *value*, *startDate*, and *endDate* fields
+```javascript
+AppleHealthkit.getHeartRateSamples(options, (err: Object, results: Array<Object>) => {
+  if (err) {
+    return;
+  }
+  console.log(results)
+});
+```
+
+```javascript
+[
+	{ value: 74.02, startDate:'2016-06-29T17:55:00.000-0400', endDate:'2016-06-29T17:55:00.000-0400' },
+	{ value: 74, startDate:'2016-03-12T13:22:00.000-0400', endDate:'2016-03-12T13:22:00.000-0400' },
+]
