@@ -1,4 +1,4 @@
-# Install the [rn-apple-healthkit] package from npm:
+Install the `rn-apple-healthkit` npm package
 
 - Run `npm install rn-apple-healthkit --save`
 - Run `react-native link rn-apple-healthkit`
