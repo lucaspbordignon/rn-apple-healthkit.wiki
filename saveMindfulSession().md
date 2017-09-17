@@ -8,3 +8,12 @@ let options = {
 };
 
 ```
+
+```
+AppleHealthKit.saveMindfulSession(options, (err, res) => {
+  if (err) return {
+    return
+  }
+  console.log('Mindful session saved')
+});
+```
