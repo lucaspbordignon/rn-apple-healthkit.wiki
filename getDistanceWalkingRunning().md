@@ -11,7 +11,7 @@ let options = {
 
 ```javascript
 AppleHealthkit.getDistanceWalkingRunning(options: Object, (err: Object, results: Object) => {
-    if (this._handleHKError(err, 'getDistanceWalkingRunning')) {
+    if (err) {
     	return;
     }
     console.log(results)
