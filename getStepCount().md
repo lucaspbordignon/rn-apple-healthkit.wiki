@@ -10,7 +10,7 @@ let options = {
 
 ```javascript
 AppleHealthkit.getStepCount(options: Object, (err: Object, results: Object) => {
-    if (this._handleHealthkitError(err, 'getStepCount')) {
+    if (err) {
         return;
     }
     console.log(results)
