@@ -16,9 +16,3 @@ AppleHealthkit.getActiveEnergyBurned(options: Object, (err: Object, results: Obj
     console.log(results)
 });
 ```
-
-```javascript
-{[
-  value: 213,
-]}
-```
