@@ -21,13 +21,13 @@ import {
 ```
 
 ```javascript
-AppleHealthkit.initHealthKit(HKOPTIONS, (err, res) => {
+AppleHealthKit.initHealthKit(HKOPTIONS, (err, res) => {
   if (this._handleHKError(err, 'initHealthKit')) {
     return;
   }
 
   // initialize the step count observer
-  AppleHealthkit.initStepCountObserver({}, () => {});
+  AppleHealthKit.initStepCountObserver({}, () => {});
 
   // add event listener for 'change:steps' and handle the
   // event in the event handler function.
