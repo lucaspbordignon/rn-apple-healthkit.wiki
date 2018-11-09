@@ -19,7 +19,7 @@ let options = {
 ```
 
 ```javascript
-AppleHealthkit.initHealthKit(options: Object, (err: string, results: Object) => {
+AppleHealthKit.initHealthKit(options: Object, (err: string, results: Object) => {
     if (err) {
         console.log("error initializing Healthkit: ", err);
         return;
